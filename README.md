@@ -1,6 +1,6 @@
 # Arduino Pong
 
-2-player Pong game running on an Arduino UNO with a TFT display. Built as part of a school project (GEL Seminar, Q1f, 2023) in a team of four. This repository covers my part: the software architecture and game programming.
+2-player Pong game running on an Arduino UNO with a TFT display. Built as part of a school project in a team of four. This repository covers my part: the software architecture and game programming.
 
 ## My Contribution
 
